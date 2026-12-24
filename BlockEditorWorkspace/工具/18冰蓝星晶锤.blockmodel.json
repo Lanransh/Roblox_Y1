@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 1,
   "guid": "c6f97952-82e0-47f3-8858-4994f00acf8c",
   "rootNodeId": "asset-root",
   "nodes": [
@@ -57,7 +57,7 @@
       "transform": {
         "position": [
           0,
-          2.3,
+          1.15,
           0
         ],
         "rotation": [
@@ -74,22 +74,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.55,
-          4.6,
-          0.3175426480542942
+          0.275,
+          2.3,
+          0.1587713240271471
         ],
         "color": "#243857",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -100,7 +91,7 @@
       "transform": {
         "position": [
           0,
-          2.3,
+          1.15,
           0
         ],
         "rotation": [
@@ -117,22 +108,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.55,
-          4.6,
-          0.3175426480542942
+          0.275,
+          2.3,
+          0.1587713240271471
         ],
         "color": "#243857",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -143,7 +125,7 @@
       "transform": {
         "position": [
           0,
-          2.3,
+          1.15,
           0
         ],
         "rotation": [
@@ -160,27 +142,52 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.55,
-          4.6,
-          0.3175426480542942
+          0.275,
+          2.3,
+          0.1587713240271471
         ],
         "color": "#243857",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
       "id": "ai-node-746",
       "name": "握持包覆下",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          0,
+          0.525,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.31,
+          0.45,
+          0.31
+        ],
+        "color": "#647e99",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-747",
+      "name": "握持包覆上",
       "parentId": "ai-node-742",
       "type": "Geometry",
       "transform": {
@@ -203,65 +210,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.62,
-          0.9,
-          0.62
+          0.31,
+          0.45,
+          0.31
         ],
         "color": "#647e99",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-747",
-      "name": "握持包覆上",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          0,
-          2.1,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.62,
-          0.9,
-          0.62
-        ],
-        "color": "#647e99",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -272,7 +227,7 @@
       "transform": {
         "position": [
           0,
-          0.58,
+          0.29,
           0
         ],
         "rotation": [
@@ -289,22 +244,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.72,
-          0.22,
-          0.72
+          0.36,
+          0.11,
+          0.36
         ],
         "color": "#d2dfe7",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -315,7 +261,7 @@
       "transform": {
         "position": [
           0,
-          2.62,
+          1.31,
           0
         ],
         "rotation": [
@@ -332,22 +278,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.72,
-          0.22,
-          0.72
+          0.36,
+          0.11,
+          0.36
         ],
         "color": "#d2dfe7",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -358,7 +295,7 @@
       "transform": {
         "position": [
           0,
-          0.2,
+          0.1,
           0
         ],
         "rotation": [
@@ -375,22 +312,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.8,
-          0.224,
-          0.73
+          0.4,
+          0.112,
+          0.365
         ],
         "color": "#d2dfe7",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -401,7 +329,7 @@
       "transform": {
         "position": [
           0,
-          0.2,
+          0.1,
           0
         ],
         "rotation": [
@@ -418,22 +346,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.624,
-          0.4,
-          0.73
+          0.312,
+          0.2,
+          0.365
         ],
         "color": "#d2dfe7",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -443,8 +362,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          0.312,
-          0.08800000000000001,
+          0.156,
+          0.044000000000000004,
           0
         ],
         "rotation": [
@@ -461,22 +380,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.12445079348883238,
-          0.12445079348883238,
-          0.73
+          0.06222539674441619,
+          0.06222539674441619,
+          0.365
         ],
         "color": "#d2dfe7",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -486,8 +396,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          0.312,
-          0.312,
+          0.156,
+          0.156,
           0
         ],
         "rotation": [
@@ -504,22 +414,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.12445079348883238,
-          0.12445079348883238,
-          0.73
+          0.06222539674441619,
+          0.06222539674441619,
+          0.365
         ],
         "color": "#d2dfe7",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -529,8 +430,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          -0.312,
-          0.08800000000000001,
+          -0.156,
+          0.044000000000000004,
           0
         ],
         "rotation": [
@@ -547,22 +448,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.12445079348883238,
-          0.12445079348883238,
-          0.73
+          0.06222539674441619,
+          0.06222539674441619,
+          0.365
         ],
         "color": "#d2dfe7",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -572,8 +464,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          -0.312,
-          0.312,
+          -0.156,
+          0.156,
           0
         ],
         "rotation": [
@@ -590,22 +482,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.12445079348883238,
-          0.12445079348883238,
-          0.73
+          0.06222539674441619,
+          0.06222539674441619,
+          0.365
         ],
         "color": "#d2dfe7",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -616,7 +499,7 @@
       "transform": {
         "position": [
           0,
-          5.18,
+          2.59,
           0
         ],
         "rotation": [
@@ -633,22 +516,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          3.8,
-          1.0103629710818451,
-          1.75
+          1.9,
+          0.5051814855409226,
+          0.875
         ],
         "color": "#8fc9dd",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -659,7 +533,7 @@
       "transform": {
         "position": [
           0,
-          5.18,
+          2.59,
           0
         ],
         "rotation": [
@@ -676,22 +550,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          3.8,
-          1.0103629710818451,
-          1.75
+          1.9,
+          0.5051814855409226,
+          0.875
         ],
         "color": "#bfe6ed",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -702,7 +567,7 @@
       "transform": {
         "position": [
           0,
-          5.18,
+          2.59,
           0
         ],
         "rotation": [
@@ -719,22 +584,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          3.8,
-          1.0103629710818451,
-          1.75
+          1.9,
+          0.5051814855409226,
+          0.875
         ],
         "color": "#6fa9c7",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -745,7 +601,7 @@
       "transform": {
         "position": [
           0,
-          5.18,
+          2.59,
           0
         ],
         "rotation": [
@@ -762,22 +618,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.86,
-          1.120059522227874,
-          1.94
+          0.43,
+          0.560029761113937,
+          0.97
         ],
         "color": "#cbdde5",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -788,7 +635,7 @@
       "transform": {
         "position": [
           0,
-          5.18,
+          2.59,
           0
         ],
         "rotation": [
@@ -805,22 +652,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.86,
-          1.120059522227874,
-          1.94
+          0.43,
+          0.560029761113937,
+          0.97
         ],
         "color": "#e0edf0",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -831,7 +669,7 @@
       "transform": {
         "position": [
           0,
-          5.18,
+          2.59,
           0
         ],
         "rotation": [
@@ -848,22 +686,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.86,
-          1.120059522227874,
-          1.94
+          0.43,
+          0.560029761113937,
+          0.97
         ],
         "color": "#a9c3d2",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -874,1298 +703,8 @@
       "transform": {
         "position": [
           0,
-          5.18,
-          -1.07
-        ],
-        "rotation": [
-          0,
-          0,
-          0
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          1.1,
-          0.6350852961085884,
-          0.22
-        ],
-        "color": "#dbe9ec",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-763",
-      "name": "银白六边厚护板-1071",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          0,
-          5.18,
-          -1.07
-        ],
-        "rotation": [
-          0,
-          0,
-          60
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          1.1,
-          0.6350852961085884,
-          0.22
-        ],
-        "color": "#dbe9ec",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-764",
-      "name": "银白六边厚护板-1072",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          0,
-          5.18,
-          -1.07
-        ],
-        "rotation": [
-          0,
-          0,
-          120
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          1.1,
-          0.6350852961085884,
-          0.22
-        ],
-        "color": "#dbe9ec",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-765",
-      "name": "银白六边厚护板1070",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          0,
-          5.18,
-          1.07
-        ],
-        "rotation": [
-          0,
-          0,
-          0
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          1.1,
-          0.6350852961085884,
-          0.22
-        ],
-        "color": "#dbe9ec",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-766",
-      "name": "银白六边厚护板1071",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          0,
-          5.18,
-          1.07
-        ],
-        "rotation": [
-          0,
-          0,
-          60
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          1.1,
-          0.6350852961085884,
-          0.22
-        ],
-        "color": "#dbe9ec",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-767",
-      "name": "银白六边厚护板1072",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          0,
-          5.18,
-          1.07
-        ],
-        "rotation": [
-          0,
-          0,
-          120
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          1.1,
-          0.6350852961085884,
-          0.22
-        ],
-        "color": "#dbe9ec",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-768",
-      "name": "低矮晶体凸点-1横",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          -0.78,
-          6.27,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.47,
-          0.1568,
-          0.49
-        ],
-        "color": "#8fc2d8",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-769",
-      "name": "低矮晶体凸点-1竖",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          -0.78,
-          6.27,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.34679999999999994,
-          0.28,
-          0.49
-        ],
-        "color": "#8fc2d8",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-770",
-      "name": "低矮晶体凸点-1斜0",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          -0.6066,
-          6.191599999999999,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          45
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.08711555544218268,
-          0.08711555544218268,
-          0.49
-        ],
-        "color": "#8fc2d8",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-771",
-      "name": "低矮晶体凸点-1斜1",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          -0.6066,
-          6.3484,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          45
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.08711555544218268,
-          0.08711555544218268,
-          0.49
-        ],
-        "color": "#8fc2d8",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-772",
-      "name": "低矮晶体凸点-1斜2",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          -0.9534,
-          6.191599999999999,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          45
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.08711555544218268,
-          0.08711555544218268,
-          0.49
-        ],
-        "color": "#8fc2d8",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-773",
-      "name": "低矮晶体凸点-1斜3",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          -0.9534,
-          6.3484,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          45
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.08711555544218268,
-          0.08711555544218268,
-          0.49
-        ],
-        "color": "#8fc2d8",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-774",
-      "name": "低矮晶体凸点0横",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          0,
-          6.319999999999999,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.47,
-          0.2128,
-          0.49
-        ],
-        "color": "#b8dfea",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-775",
-      "name": "低矮晶体凸点0竖",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          0,
-          6.319999999999999,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.30279999999999996,
-          0.38,
-          0.49
-        ],
-        "color": "#b8dfea",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-776",
-      "name": "低矮晶体凸点0斜0",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          0.15139999999999998,
-          6.2136,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          45
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.11822825381439077,
-          0.11822825381439077,
-          0.49
-        ],
-        "color": "#b8dfea",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-777",
-      "name": "低矮晶体凸点0斜1",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          0.15139999999999998,
-          6.426399999999999,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          45
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.11822825381439077,
-          0.11822825381439077,
-          0.49
-        ],
-        "color": "#b8dfea",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-778",
-      "name": "低矮晶体凸点0斜2",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          -0.15139999999999998,
-          6.2136,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          45
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.11822825381439077,
-          0.11822825381439077,
-          0.49
-        ],
-        "color": "#b8dfea",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-779",
-      "name": "低矮晶体凸点0斜3",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          -0.15139999999999998,
-          6.426399999999999,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          45
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.11822825381439077,
-          0.11822825381439077,
-          0.49
-        ],
-        "color": "#b8dfea",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-780",
-      "name": "低矮晶体凸点1横",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          0.78,
-          6.27,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.47,
-          0.1568,
-          0.49
-        ],
-        "color": "#8fc2d8",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-781",
-      "name": "低矮晶体凸点1竖",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          0.78,
-          6.27,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.34679999999999994,
-          0.28,
-          0.49
-        ],
-        "color": "#8fc2d8",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-782",
-      "name": "低矮晶体凸点1斜0",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          0.9534,
-          6.191599999999999,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          45
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.08711555544218268,
-          0.08711555544218268,
-          0.49
-        ],
-        "color": "#8fc2d8",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-783",
-      "name": "低矮晶体凸点1斜1",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          0.9534,
-          6.3484,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          45
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.08711555544218268,
-          0.08711555544218268,
-          0.49
-        ],
-        "color": "#8fc2d8",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-784",
-      "name": "低矮晶体凸点1斜2",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          0.6066,
-          6.191599999999999,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          45
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.08711555544218268,
-          0.08711555544218268,
-          0.49
-        ],
-        "color": "#8fc2d8",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-785",
-      "name": "低矮晶体凸点1斜3",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          0.6066,
-          6.3484,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          45
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.08711555544218268,
-          0.08711555544218268,
-          0.49
-        ],
-        "color": "#8fc2d8",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-786",
-      "name": "银白连接套横",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          0,
-          3.93,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.82,
-          0.3136,
-          0.85
-        ],
-        "color": "#bdd1dc",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-787",
-      "name": "银白连接套竖",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          0,
-          3.93,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.5735999999999999,
-          0.56,
-          0.85
-        ],
-        "color": "#bdd1dc",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-788",
-      "name": "银白连接套斜0",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          0.28679999999999994,
-          3.7732,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          45
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.17423111088436535,
-          0.17423111088436535,
-          0.85
-        ],
-        "color": "#bdd1dc",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-789",
-      "name": "银白连接套斜1",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          0.28679999999999994,
-          4.0868,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          45
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.17423111088436535,
-          0.17423111088436535,
-          0.85
-        ],
-        "color": "#bdd1dc",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-790",
-      "name": "银白连接套斜2",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          -0.28679999999999994,
-          3.7732,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          45
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.17423111088436535,
-          0.17423111088436535,
-          0.85
-        ],
-        "color": "#bdd1dc",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-791",
-      "name": "银白连接套斜3",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          -0.28679999999999994,
-          4.0868,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          45
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.17423111088436535,
-          0.17423111088436535,
-          0.85
-        ],
-        "color": "#bdd1dc",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-792",
-      "name": "尾帽藏蓝嵌面",
-      "parentId": "ai-node-742",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          0,
-          0.21,
-          0.4
+          2.59,
+          -0.535
         ],
         "rotation": [
           0,
@@ -2182,21 +721,1032 @@
         "type": "Box",
         "size": [
           0.55,
-          0.24,
-          0.1
+          0.3175426480542942,
+          0.11
+        ],
+        "color": "#dbe9ec",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-763",
+      "name": "银白六边厚护板-1071",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          0,
+          2.59,
+          -0.535
+        ],
+        "rotation": [
+          0,
+          0,
+          60
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.55,
+          0.3175426480542942,
+          0.11
+        ],
+        "color": "#dbe9ec",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-764",
+      "name": "银白六边厚护板-1072",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          0,
+          2.59,
+          -0.535
+        ],
+        "rotation": [
+          0,
+          0,
+          120
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.55,
+          0.3175426480542942,
+          0.11
+        ],
+        "color": "#dbe9ec",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-765",
+      "name": "银白六边厚护板1070",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          0,
+          2.59,
+          0.535
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.55,
+          0.3175426480542942,
+          0.11
+        ],
+        "color": "#dbe9ec",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-766",
+      "name": "银白六边厚护板1071",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          0,
+          2.59,
+          0.535
+        ],
+        "rotation": [
+          0,
+          0,
+          60
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.55,
+          0.3175426480542942,
+          0.11
+        ],
+        "color": "#dbe9ec",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-767",
+      "name": "银白六边厚护板1072",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          0,
+          2.59,
+          0.535
+        ],
+        "rotation": [
+          0,
+          0,
+          120
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.55,
+          0.3175426480542942,
+          0.11
+        ],
+        "color": "#dbe9ec",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-768",
+      "name": "低矮晶体凸点-1横",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          -0.39,
+          3.135,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.235,
+          0.0784,
+          0.245
+        ],
+        "color": "#8fc2d8",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-769",
+      "name": "低矮晶体凸点-1竖",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          -0.39,
+          3.135,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.17339999999999997,
+          0.14,
+          0.245
+        ],
+        "color": "#8fc2d8",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-770",
+      "name": "低矮晶体凸点-1斜0",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          -0.3033,
+          3.0957999999999997,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          45
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.04355777772109134,
+          0.04355777772109134,
+          0.245
+        ],
+        "color": "#8fc2d8",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-771",
+      "name": "低矮晶体凸点-1斜1",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          -0.3033,
+          3.1742,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          45
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.04355777772109134,
+          0.04355777772109134,
+          0.245
+        ],
+        "color": "#8fc2d8",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-772",
+      "name": "低矮晶体凸点-1斜2",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          -0.4767,
+          3.0957999999999997,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          45
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.04355777772109134,
+          0.04355777772109134,
+          0.245
+        ],
+        "color": "#8fc2d8",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-773",
+      "name": "低矮晶体凸点-1斜3",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          -0.4767,
+          3.1742,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          45
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.04355777772109134,
+          0.04355777772109134,
+          0.245
+        ],
+        "color": "#8fc2d8",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-774",
+      "name": "低矮晶体凸点0横",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          0,
+          3.1599999999999997,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.235,
+          0.1064,
+          0.245
+        ],
+        "color": "#b8dfea",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-775",
+      "name": "低矮晶体凸点0竖",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          0,
+          3.1599999999999997,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.15139999999999998,
+          0.19,
+          0.245
+        ],
+        "color": "#b8dfea",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-776",
+      "name": "低矮晶体凸点0斜0",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          0.07569999999999999,
+          3.1068,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          45
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.059114126907195384,
+          0.059114126907195384,
+          0.245
+        ],
+        "color": "#b8dfea",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-777",
+      "name": "低矮晶体凸点0斜1",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          0.07569999999999999,
+          3.2131999999999996,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          45
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.059114126907195384,
+          0.059114126907195384,
+          0.245
+        ],
+        "color": "#b8dfea",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-778",
+      "name": "低矮晶体凸点0斜2",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          -0.07569999999999999,
+          3.1068,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          45
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.059114126907195384,
+          0.059114126907195384,
+          0.245
+        ],
+        "color": "#b8dfea",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-779",
+      "name": "低矮晶体凸点0斜3",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          -0.07569999999999999,
+          3.2131999999999996,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          45
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.059114126907195384,
+          0.059114126907195384,
+          0.245
+        ],
+        "color": "#b8dfea",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-780",
+      "name": "低矮晶体凸点1横",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          0.39,
+          3.135,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.235,
+          0.0784,
+          0.245
+        ],
+        "color": "#8fc2d8",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-781",
+      "name": "低矮晶体凸点1竖",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          0.39,
+          3.135,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.17339999999999997,
+          0.14,
+          0.245
+        ],
+        "color": "#8fc2d8",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-782",
+      "name": "低矮晶体凸点1斜0",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          0.4767,
+          3.0957999999999997,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          45
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.04355777772109134,
+          0.04355777772109134,
+          0.245
+        ],
+        "color": "#8fc2d8",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-783",
+      "name": "低矮晶体凸点1斜1",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          0.4767,
+          3.1742,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          45
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.04355777772109134,
+          0.04355777772109134,
+          0.245
+        ],
+        "color": "#8fc2d8",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-784",
+      "name": "低矮晶体凸点1斜2",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          0.3033,
+          3.0957999999999997,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          45
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.04355777772109134,
+          0.04355777772109134,
+          0.245
+        ],
+        "color": "#8fc2d8",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-785",
+      "name": "低矮晶体凸点1斜3",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          0.3033,
+          3.1742,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          45
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.04355777772109134,
+          0.04355777772109134,
+          0.245
+        ],
+        "color": "#8fc2d8",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-786",
+      "name": "银白连接套横",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          0,
+          1.965,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.41,
+          0.1568,
+          0.425
+        ],
+        "color": "#bdd1dc",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-787",
+      "name": "银白连接套竖",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          0,
+          1.965,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.28679999999999994,
+          0.28,
+          0.425
+        ],
+        "color": "#bdd1dc",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-788",
+      "name": "银白连接套斜0",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          0.14339999999999997,
+          1.8866,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          45
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.08711555544218268,
+          0.08711555544218268,
+          0.425
+        ],
+        "color": "#bdd1dc",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-789",
+      "name": "银白连接套斜1",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          0.14339999999999997,
+          2.0434,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          45
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.08711555544218268,
+          0.08711555544218268,
+          0.425
+        ],
+        "color": "#bdd1dc",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-790",
+      "name": "银白连接套斜2",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          -0.14339999999999997,
+          1.8866,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          45
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.08711555544218268,
+          0.08711555544218268,
+          0.425
+        ],
+        "color": "#bdd1dc",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-791",
+      "name": "银白连接套斜3",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          -0.14339999999999997,
+          2.0434,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          45
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.08711555544218268,
+          0.08711555544218268,
+          0.425
+        ],
+        "color": "#bdd1dc",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-792",
+      "name": "尾帽藏蓝嵌面",
+      "parentId": "ai-node-742",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          0,
+          0.105,
+          0.2
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.275,
+          0.12,
+          0.05
         ],
         "color": "#283f63",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -2206,8 +1756,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          -1.92,
-          5.18,
+          -0.96,
+          2.59,
           0
         ],
         "rotation": [
@@ -2224,22 +1774,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.08,
-          1.0103629710818451,
-          1.75
+          0.04,
+          0.5051814855409226,
+          0.875
         ],
         "color": "#9bceda",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -2249,8 +1790,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          -1.92,
-          5.18,
+          -0.96,
+          2.59,
           0
         ],
         "rotation": [
@@ -2267,22 +1808,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.08,
-          1.0103629710818451,
-          1.75
+          0.04,
+          0.5051814855409226,
+          0.875
         ],
         "color": "#9bceda",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -2292,8 +1824,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          -1.92,
-          5.18,
+          -0.96,
+          2.59,
           0
         ],
         "rotation": [
@@ -2310,22 +1842,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.08,
-          1.0103629710818451,
-          1.75
+          0.04,
+          0.5051814855409226,
+          0.875
         ],
         "color": "#9bceda",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -2335,8 +1858,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          1.92,
-          5.18,
+          0.96,
+          2.59,
           0
         ],
         "rotation": [
@@ -2353,22 +1876,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.08,
-          1.0103629710818451,
-          1.75
+          0.04,
+          0.5051814855409226,
+          0.875
         ],
         "color": "#cbeaf0",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -2378,8 +1892,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          1.92,
-          5.18,
+          0.96,
+          2.59,
           0
         ],
         "rotation": [
@@ -2396,22 +1910,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.08,
-          1.0103629710818451,
-          1.75
+          0.04,
+          0.5051814855409226,
+          0.875
         ],
         "color": "#cbeaf0",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -2421,8 +1926,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          1.92,
-          5.18,
+          0.96,
+          2.59,
           0
         ],
         "rotation": [
@@ -2439,22 +1944,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.08,
-          1.0103629710818451,
-          1.75
+          0.04,
+          0.5051814855409226,
+          0.875
         ],
         "color": "#cbeaf0",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     }
   ],

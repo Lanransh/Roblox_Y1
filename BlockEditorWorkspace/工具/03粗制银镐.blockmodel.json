@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 1,
   "guid": "d53d6cd8-62cc-4154-80da-ddb233fc0e29",
   "rootNodeId": "asset-root",
   "nodes": [
@@ -57,7 +57,7 @@
       "transform": {
         "position": [
           0,
-          2.3,
+          1.15,
           0
         ],
         "rotation": [
@@ -74,27 +74,52 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.55,
-          4.6,
-          0.55
+          0.275,
+          2.3,
+          0.275
         ],
         "color": "#553621",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
       "id": "ai-node-85",
       "name": "握持包覆下",
+      "parentId": "ai-node-83",
+      "type": "Geometry",
+      "transform": {
+        "position": [
+          0,
+          0.525,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "geometry": {
+        "type": "Box",
+        "size": [
+          0.31,
+          0.45,
+          0.31
+        ],
+        "color": "#b6b09b",
+        "checker": false,
+        "studs": false
+      }
+    },
+    {
+      "id": "ai-node-86",
+      "name": "握持包覆上",
       "parentId": "ai-node-83",
       "type": "Geometry",
       "transform": {
@@ -117,65 +142,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.62,
-          0.9,
-          0.62
+          0.31,
+          0.45,
+          0.31
         ],
         "color": "#b6b09b",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
-      }
-    },
-    {
-      "id": "ai-node-86",
-      "name": "握持包覆上",
-      "parentId": "ai-node-83",
-      "type": "Geometry",
-      "transform": {
-        "position": [
-          0,
-          2.1,
-          0
-        ],
-        "rotation": [
-          0,
-          0,
-          0
-        ],
-        "scale": [
-          1,
-          1,
-          1
-        ]
-      },
-      "geometry": {
-        "type": "Box",
-        "size": [
-          0.62,
-          0.9,
-          0.62
-        ],
-        "color": "#b6b09b",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -186,7 +159,7 @@
       "transform": {
         "position": [
           0,
-          0.58,
+          0.29,
           0
         ],
         "rotation": [
@@ -203,22 +176,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.72,
-          0.22,
-          0.72
+          0.36,
+          0.11,
+          0.36
         ],
         "color": "#555961",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -229,7 +193,7 @@
       "transform": {
         "position": [
           0,
-          2.62,
+          1.31,
           0
         ],
         "rotation": [
@@ -246,22 +210,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.72,
-          0.22,
-          0.72
+          0.36,
+          0.11,
+          0.36
         ],
         "color": "#555961",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -272,7 +227,7 @@
       "transform": {
         "position": [
           0,
-          0.2,
+          0.1,
           0
         ],
         "rotation": [
@@ -289,22 +244,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.8,
-          0.224,
-          0.73
+          0.4,
+          0.112,
+          0.365
         ],
         "color": "#555961",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -315,7 +261,7 @@
       "transform": {
         "position": [
           0,
-          0.2,
+          0.1,
           0
         ],
         "rotation": [
@@ -332,22 +278,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.624,
-          0.4,
-          0.73
+          0.312,
+          0.2,
+          0.365
         ],
         "color": "#555961",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -357,8 +294,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          0.312,
-          0.08800000000000001,
+          0.156,
+          0.044000000000000004,
           0
         ],
         "rotation": [
@@ -375,22 +312,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.12445079348883238,
-          0.12445079348883238,
-          0.73
+          0.06222539674441619,
+          0.06222539674441619,
+          0.365
         ],
         "color": "#555961",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -400,8 +328,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          0.312,
-          0.312,
+          0.156,
+          0.156,
           0
         ],
         "rotation": [
@@ -418,22 +346,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.12445079348883238,
-          0.12445079348883238,
-          0.73
+          0.06222539674441619,
+          0.06222539674441619,
+          0.365
         ],
         "color": "#555961",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -443,8 +362,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          -0.312,
-          0.08800000000000001,
+          -0.156,
+          0.044000000000000004,
           0
         ],
         "rotation": [
@@ -461,22 +380,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.12445079348883238,
-          0.12445079348883238,
-          0.73
+          0.06222539674441619,
+          0.06222539674441619,
+          0.365
         ],
         "color": "#555961",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -486,8 +396,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          -0.312,
-          0.312,
+          -0.156,
+          0.156,
           0
         ],
         "rotation": [
@@ -504,22 +414,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.12445079348883238,
-          0.12445079348883238,
-          0.73
+          0.06222539674441619,
+          0.06222539674441619,
+          0.365
         ],
         "color": "#555961",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -530,7 +431,7 @@
       "transform": {
         "position": [
           0,
-          4.65,
+          2.325,
           0
         ],
         "rotation": [
@@ -547,22 +448,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          1,
-          0.532,
-          0.85
+          0.5,
+          0.266,
+          0.425
         ],
         "color": "#71767b",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -573,7 +465,7 @@
       "transform": {
         "position": [
           0,
-          4.65,
+          2.325,
           0
         ],
         "rotation": [
@@ -590,22 +482,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.5820000000000001,
-          0.95,
-          0.85
+          0.29100000000000004,
+          0.475,
+          0.425
         ],
         "color": "#71767b",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -615,8 +498,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          0.29100000000000004,
-          4.384,
+          0.14550000000000002,
+          2.192,
           0
         ],
         "rotation": [
@@ -633,22 +516,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.2955706345359769,
-          0.2955706345359769,
-          0.85
+          0.14778531726798844,
+          0.14778531726798844,
+          0.425
         ],
         "color": "#71767b",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -658,8 +532,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          0.29100000000000004,
-          4.916,
+          0.14550000000000002,
+          2.458,
           0
         ],
         "rotation": [
@@ -676,22 +550,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.2955706345359769,
-          0.2955706345359769,
-          0.85
+          0.14778531726798844,
+          0.14778531726798844,
+          0.425
         ],
         "color": "#71767b",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -701,8 +566,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          -0.29100000000000004,
-          4.384,
+          -0.14550000000000002,
+          2.192,
           0
         ],
         "rotation": [
@@ -719,22 +584,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.2955706345359769,
-          0.2955706345359769,
-          0.85
+          0.14778531726798844,
+          0.14778531726798844,
+          0.425
         ],
         "color": "#71767b",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -744,8 +600,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          -0.29100000000000004,
-          4.916,
+          -0.14550000000000002,
+          2.458,
           0
         ],
         "rotation": [
@@ -762,22 +618,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.2955706345359769,
-          0.2955706345359769,
-          0.85
+          0.14778531726798844,
+          0.14778531726798844,
+          0.425
         ],
         "color": "#71767b",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -788,8 +635,8 @@
       "transform": {
         "position": [
           0,
-          4.68,
-          0.49
+          2.34,
+          0.245
         ],
         "rotation": [
           0,
@@ -805,22 +652,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.85,
-          0.65,
-          0.16
+          0.425,
+          0.325,
+          0.08
         ],
         "color": "#a0a5a8",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -830,9 +668,9 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          -0.28,
-          4.68,
-          0.61
+          -0.14,
+          2.34,
+          0.305
         ],
         "rotation": [
           0,
@@ -848,22 +686,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.21,
-          0.21,
-          0.13
+          0.105,
+          0.105,
+          0.065
         ],
         "color": "#c2c4c4",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -873,9 +702,9 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          0.28,
-          4.68,
-          0.61
+          0.14,
+          2.34,
+          0.305
         ],
         "rotation": [
           0,
@@ -891,22 +720,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.21,
-          0.21,
-          0.13
+          0.105,
+          0.105,
+          0.065
         ],
         "color": "#c2c4c4",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -916,8 +736,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          -0.87,
-          4.62,
+          -0.435,
+          2.31,
           0
         ],
         "rotation": [
@@ -934,22 +754,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          1,
-          0.36,
-          0.7
+          0.5,
+          0.18,
+          0.35
         ],
         "color": "#777d83",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -959,8 +770,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          -0.57,
-          4.91,
+          -0.285,
+          2.455,
           0
         ],
         "rotation": [
@@ -977,22 +788,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.36,
-          0.22,
-          0.7
+          0.18,
+          0.11,
+          0.35
         ],
         "color": "#adb2b5",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -1002,8 +804,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          -1.25,
-          4.82,
+          -0.625,
+          2.41,
           0
         ],
         "rotation": [
@@ -1020,22 +822,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.24,
-          0.22,
-          0.7
+          0.12,
+          0.11,
+          0.35
         ],
         "color": "#969da1",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -1045,8 +838,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          -1.47,
-          4.32,
+          -0.735,
+          2.16,
           0
         ],
         "rotation": [
@@ -1063,22 +856,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.7280109889280518,
-          0.47,
-          0.64
+          0.3640054944640259,
+          0.235,
+          0.32
         ],
         "color": "#777d83",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -1088,8 +872,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          -1.77,
-          3.77,
+          -0.885,
+          1.885,
           0
         ],
         "rotation": [
@@ -1106,22 +890,13 @@
       "geometry": {
         "type": "Slope",
         "size": [
-          0.4,
-          0.66,
-          0.57
+          0.2,
+          0.33,
+          0.285
         ],
         "color": "#bec4c8",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -1131,8 +906,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          0.7949999999999999,
-          4.645,
+          0.39749999999999996,
+          2.3225,
           0
         ],
         "rotation": [
@@ -1149,22 +924,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.8348652585896721,
-          0.59,
-          0.7
+          0.41743262929483604,
+          0.295,
+          0.35
         ],
         "color": "#7b8185",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -1174,8 +940,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          1.375,
-          4.41,
+          0.6875,
+          2.205,
           0
         ],
         "rotation": [
@@ -1192,22 +958,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.6161980201201559,
-          0.46,
-          0.64
+          0.30809901006007795,
+          0.23,
+          0.32
         ],
         "color": "#626a70",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -1217,8 +974,8 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          1.64,
-          3.94,
+          0.82,
+          1.97,
           0
         ],
         "rotation": [
@@ -1235,22 +992,13 @@
       "geometry": {
         "type": "Slope",
         "size": [
-          0.4,
-          0.59,
-          0.57
+          0.2,
+          0.295,
+          0.285
         ],
         "color": "#b0b8be",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -1261,7 +1009,7 @@
       "transform": {
         "position": [
           0,
-          4.1,
+          2.05,
           0
         ],
         "rotation": [
@@ -1278,22 +1026,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.7,
-          0.29,
-          0.7
+          0.35,
+          0.145,
+          0.35
         ],
         "color": "#555961",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     }
   ],

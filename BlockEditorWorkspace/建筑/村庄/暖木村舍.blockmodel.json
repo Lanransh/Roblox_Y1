@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 1,
   "guid": "1583a22d-6ad0-4074-b983-1257412b3193",
   "rootNodeId": "asset-root",
   "nodes": [
@@ -57,7 +57,7 @@
       "transform": {
         "position": [
           0,
-          0.3,
+          0.15,
           0
         ],
         "rotation": [
@@ -74,12 +74,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          8.8,
-          0.6,
-          7.8
+          4.4,
+          0.3,
+          3.9
         ],
         "color": "#8a8776",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -90,7 +91,7 @@
       "transform": {
         "position": [
           0,
-          3.4,
+          1.7,
           0
         ],
         "rotation": [
@@ -107,12 +108,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          8,
-          5.6,
-          7
+          4,
+          2.8,
+          3.5
         ],
         "color": "#d9ae6d",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -122,9 +124,9 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          -3.85,
-          3.5,
-          -3.35
+          -1.925,
+          1.75,
+          -1.675
         ],
         "rotation": [
           0,
@@ -140,12 +142,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.5,
-          5.8,
-          0.5
+          0.25,
+          2.9,
+          0.25
         ],
         "color": "#775034",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -155,9 +158,9 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          -3.85,
-          3.5,
-          3.35
+          -1.925,
+          1.75,
+          1.675
         ],
         "rotation": [
           0,
@@ -173,12 +176,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.5,
-          5.8,
-          0.5
+          0.25,
+          2.9,
+          0.25
         ],
         "color": "#775034",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -188,9 +192,9 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          3.85,
-          3.5,
-          -3.35
+          1.925,
+          1.75,
+          -1.675
         ],
         "rotation": [
           0,
@@ -206,12 +210,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.5,
-          5.8,
-          0.5
+          0.25,
+          2.9,
+          0.25
         ],
         "color": "#775034",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -221,9 +226,9 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          3.85,
-          3.5,
-          3.35
+          1.925,
+          1.75,
+          1.675
         ],
         "rotation": [
           0,
@@ -239,12 +244,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.5,
-          5.8,
-          0.5
+          0.25,
+          2.9,
+          0.25
         ],
         "color": "#775034",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -255,8 +261,8 @@
       "transform": {
         "position": [
           0,
-          5.9,
-          3.4
+          2.95,
+          1.7
         ],
         "rotation": [
           0,
@@ -272,12 +278,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          8.3,
-          0.5,
-          0.55
+          4.15,
+          0.25,
+          0.275
         ],
         "color": "#775034",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -288,8 +295,8 @@
       "transform": {
         "position": [
           0,
-          5.9,
-          -3.4
+          2.95,
+          -1.7
         ],
         "rotation": [
           0,
@@ -305,12 +312,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          8.3,
-          0.5,
-          0.55
+          4.15,
+          0.25,
+          0.275
         ],
         "color": "#775034",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -321,7 +329,7 @@
       "transform": {
         "position": [
           0,
-          6.5,
+          3.25,
           0
         ],
         "rotation": [
@@ -338,12 +346,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          9.4,
-          0.8,
-          8.5
+          4.7,
+          0.4,
+          4.25
         ],
         "color": "#9e633b",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -354,7 +363,7 @@
       "transform": {
         "position": [
           0,
-          7.15,
+          3.575,
           0
         ],
         "rotation": [
@@ -371,12 +380,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          7.7,
-          0.8,
-          8.5
+          3.85,
+          0.4,
+          4.25
         ],
         "color": "#885234",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -387,7 +397,7 @@
       "transform": {
         "position": [
           0,
-          7.8,
+          3.9,
           0
         ],
         "rotation": [
@@ -404,12 +414,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          6,
-          0.8,
-          8.5
+          3,
+          0.4,
+          4.25
         ],
         "color": "#9e633b",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -420,7 +431,7 @@
       "transform": {
         "position": [
           0,
-          8.45,
+          4.225,
           0
         ],
         "rotation": [
@@ -437,12 +448,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          4.300000000000001,
-          0.8,
-          8.5
+          2.1500000000000004,
+          0.4,
+          4.25
         ],
         "color": "#885234",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -453,7 +465,7 @@
       "transform": {
         "position": [
           0,
-          9.1,
+          4.55,
           0
         ],
         "rotation": [
@@ -470,12 +482,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          2.6000000000000005,
-          0.8,
-          8.5
+          1.3000000000000003,
+          0.4,
+          4.25
         ],
         "color": "#9e633b",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -486,7 +499,7 @@
       "transform": {
         "position": [
           0,
-          9.6,
+          4.8,
           0
         ],
         "rotation": [
@@ -503,12 +516,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          1.5,
-          0.45,
-          8.8
+          0.75,
+          0.225,
+          4.4
         ],
         "color": "#c08a50",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -518,9 +532,9 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          2.5,
-          8.3,
-          -1.6
+          1.25,
+          4.15,
+          -0.8
         ],
         "rotation": [
           0,
@@ -536,12 +550,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          1.05,
-          3,
-          1.1
+          0.525,
+          1.5,
+          0.55
         ],
         "color": "#938a79",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -551,9 +566,9 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          2.5,
-          9.9,
-          -1.6
+          1.25,
+          4.95,
+          -0.8
         ],
         "rotation": [
           0,
@@ -569,12 +584,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          1.4,
-          0.35,
-          1.5
+          0.7,
+          0.175,
+          0.75
         ],
         "color": "#625f54",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -585,8 +601,8 @@
       "transform": {
         "position": [
           0,
-          2.35,
-          3.58
+          1.175,
+          1.79
         ],
         "rotation": [
           0,
@@ -602,12 +618,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          2.15,
-          3.8,
-          0.25
+          1.075,
+          1.9,
+          0.125
         ],
         "color": "#65482f",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -618,8 +635,8 @@
       "transform": {
         "position": [
           0,
-          2.1,
-          3.76
+          1.05,
+          1.88
         ],
         "rotation": [
           0,
@@ -635,12 +652,13 @@
       "geometry": {
         "type": "Box",
         "size": [
+          0.825,
           1.65,
-          3.3,
-          0.2
+          0.1
         ],
         "color": "#a47143",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -650,9 +668,9 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          0.55,
-          2,
-          3.95
+          0.275,
+          1,
+          1.975
         ],
         "rotation": [
           0,
@@ -668,22 +686,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.18,
-          0.22,
-          0.16
+          0.09,
+          0.11,
+          0.08
         ],
         "color": "#d7b85e",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -694,8 +703,8 @@
       "transform": {
         "position": [
           0,
-          0.3,
-          4.05
+          0.15,
+          2.025
         ],
         "rotation": [
           0,
@@ -711,12 +720,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          2.6,
-          0.35,
-          1.15
+          1.3,
+          0.175,
+          0.575
         ],
         "color": "#a39c83",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -726,9 +736,9 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          -2.6,
-          3.65,
-          3.58
+          -1.3,
+          1.825,
+          1.79
         ],
         "rotation": [
           0,
@@ -744,12 +754,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          1.85,
-          2,
-          0.3
+          0.925,
+          1,
+          0.15
         ],
         "color": "#775034",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -759,9 +770,9 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          -2.6,
-          3.65,
-          3.78
+          -1.3,
+          1.825,
+          1.89
         ],
         "rotation": [
           0,
@@ -777,22 +788,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          1.4,
-          1.55,
-          0.12
+          0.7,
+          0.775,
+          0.06
         ],
         "color": "#ffe4a0",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -802,9 +804,9 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          -2.6,
-          3.65,
-          3.88
+          -1.3,
+          1.825,
+          1.94
         ],
         "rotation": [
           0,
@@ -820,12 +822,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.14,
-          1.6,
-          0.15
+          0.07,
+          0.8,
+          0.075
         ],
         "color": "#b0824c",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -835,9 +838,9 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          -2.6,
-          3.65,
-          3.88
+          -1.3,
+          1.825,
+          1.94
         ],
         "rotation": [
           0,
@@ -853,12 +856,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          1.45,
-          0.14,
-          0.15
+          0.725,
+          0.07,
+          0.075
         ],
         "color": "#b0824c",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -868,9 +872,9 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          -2.6,
-          2.58,
-          3.7
+          -1.3,
+          1.29,
+          1.85
         ],
         "rotation": [
           0,
@@ -886,12 +890,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          2.05,
-          0.22,
-          0.6
+          1.025,
+          0.11,
+          0.3
         ],
         "color": "#b0824c",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -901,9 +906,9 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          2.6,
-          3.65,
-          3.58
+          1.3,
+          1.825,
+          1.79
         ],
         "rotation": [
           0,
@@ -919,12 +924,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          1.85,
-          2,
-          0.3
+          0.925,
+          1,
+          0.15
         ],
         "color": "#775034",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -934,9 +940,9 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          2.6,
-          3.65,
-          3.78
+          1.3,
+          1.825,
+          1.89
         ],
         "rotation": [
           0,
@@ -952,22 +958,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          1.4,
-          1.55,
-          0.12
+          0.7,
+          0.775,
+          0.06
         ],
         "color": "#ffe4a0",
-        "texturePattern": "solid",
-        "roblox": {
-          "surfaces": {
-            "top": "Smooth",
-            "bottom": "Smooth",
-            "left": "Smooth",
-            "right": "Smooth",
-            "front": "Smooth",
-            "back": "Smooth"
-          }
-        }
+        "checker": false,
+        "studs": false
       }
     },
     {
@@ -977,9 +974,9 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          2.6,
-          3.65,
-          3.88
+          1.3,
+          1.825,
+          1.94
         ],
         "rotation": [
           0,
@@ -995,12 +992,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          0.14,
-          1.6,
-          0.15
+          0.07,
+          0.8,
+          0.075
         ],
         "color": "#b0824c",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -1010,9 +1008,9 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          2.6,
-          3.65,
-          3.88
+          1.3,
+          1.825,
+          1.94
         ],
         "rotation": [
           0,
@@ -1028,12 +1026,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          1.45,
-          0.14,
-          0.15
+          0.725,
+          0.07,
+          0.075
         ],
         "color": "#b0824c",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     },
     {
@@ -1043,9 +1042,9 @@
       "type": "Geometry",
       "transform": {
         "position": [
-          2.6,
-          2.58,
-          3.7
+          1.3,
+          1.29,
+          1.85
         ],
         "rotation": [
           0,
@@ -1061,12 +1060,13 @@
       "geometry": {
         "type": "Box",
         "size": [
-          2.05,
-          0.22,
-          0.6
+          1.025,
+          0.11,
+          0.3
         ],
         "color": "#b0824c",
-        "texturePattern": "solid"
+        "checker": false,
+        "studs": true
       }
     }
   ],

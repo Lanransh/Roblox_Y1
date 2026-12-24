@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 1,
   "guid": "9ece487b-544f-4479-aaad-530fedc9eaa8",
   "rootNodeId": "studio-block-models-root",
   "nodes": [
@@ -60,7 +60,7 @@
       "type": "PrefabReference",
       "transform": {
         "position": [
-          996,
+          498,
           0,
           0
         ],
@@ -87,9 +87,9 @@
       "type": "PrefabReference",
       "transform": {
         "position": [
-          1977.9273578299199,
+          988.9636789149599,
           0,
-          7.711072368
+          3.855536184
         ],
         "rotation": [
           0,
