@@ -10,8 +10,7 @@
     invitePending: boolean；原生邀请检查或调用进行中，期间邀请按钮不可点击。
 
 【初始化与刷新】
-  接入类继承 CFriendBoostView。在接入 OnReady 中先调用父 OnReady，
-  然后准备 Config 和 State、订阅同服好友人数、调用 RefreshUI。
+  接入类继承 CFriendBoostView。在 BindUIData 中准备 Config 和 State、订阅同服好友人数，基类负责首次刷新。
   初始 Hide；主界面入口调用 Show。数据或邀请状态变化后更新 State 并 RefreshUI。
   语言变化时刷新。继承节点绑定、Render、RefreshUI 及显隐，不重复绑定按钮。
 
@@ -33,7 +32,7 @@ local TranslationTexts = Text.Define("FriendBoostUI", {
 CFriendBoostView.BaseViewTranslationTexts = TranslationTexts
 
 --- 绑定好友倍率和规则文本，将界面的邀请和关闭动作交给接入层。
-function CFriendBoostView:OnReady()
+function CFriendBoostView:BindControls()
     local root = FXLoader:PlayerGui("FriendBoostUI")
     self._multiplierTxt = FXLoader:Here(root, "PopupPanelImg.CurrentBoostImg.MultiplierTxt")
     self._rulesTxt = FXLoader:Here(root, "PopupPanelImg.ExplanationImg.RulesTxt")
@@ -56,7 +55,7 @@ end
 
 --- 显示当前训练加成和好友计入规则；等待原生邀请时暂时锁定邀请按钮。
 --- @param state table 当前加成和邀请状态。
-function CFriendBoostView:Render(state)
+function CFriendBoostView:Render(state, config)
     local config = self:GetUIConfig()
     self._multiplierTxt.Text = "+" .. FormatPercent(state.bonusRate) .. "%"
     self._rulesTxt.Text = Text.Tr(TranslationTexts.Rules, {

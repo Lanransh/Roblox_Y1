@@ -22,11 +22,9 @@ State：
 
 项目接口：
   必需 GetCompName() -> string，返回玩家组件协作名称。
-  必需 OnReady() -> 无返回值：
-    先调用 Super.OnReady(self)，提供完整 Config/State，再 BindUIData()。
-    初始 Hide()，建立一次数据和语言订阅。
+  OnReady 自动绑定控件、数据并首次刷新，业务入口按需 Show。
   条件覆写 BindUIData() -> 无返回值：
-    读取服务端 VIP 资格并 RefreshUI()；父实现只刷新。
+    读取服务端 VIP 资格，建立一次数据和语言订阅。
   必需 OnUIAction(action:string, payload:table) -> 无返回值：
     Buy 核对 itemId、资格和 pending 后发起真实购买。
     Close 调用 Hide()；不调用父实现。
@@ -64,7 +62,7 @@ function CPurchaseIntroView:FormatNumber(value)
 end
 
 --- 只绑定 VIP 窗口的购买和关闭动作，不在展示层发放权益。
-function CPurchaseIntroView:OnReady()
+function CPurchaseIntroView:BindControls()
     local root = FXLoader:PlayerGui("PurchaseIntroUI")
     self.BuyBtn = FXLoader:Here(root, "PopupPanelImg.BuyBtn")
     self.ButtonTxt = FXLoader:Here(self.BuyBtn, "ButtonTxt")
@@ -83,14 +81,9 @@ function CPurchaseIntroView:OnReady()
     end))
 end
 
---- 重新打开时刷新报价和资格，不重复建立监听。
-function CPurchaseIntroView:OnShow()
-    self:RefreshUI()
-end
-
 --- 静态 VIP 内容保存在设计节点中，这里只映射平台购买状态。
 --- @param state table 包含 status 和 pending 的完整购买状态。
-function CPurchaseIntroView:Render(state)
+function CPurchaseIntroView:Render(state, config)
     local config = self:GetUIConfig()
     local canBuy = state.status == "Ready" and not state.pending and config.price ~= nil
     if state.status == "Purchased" then

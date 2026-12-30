@@ -21,10 +21,9 @@ GM 面板接入契约（仅管理员自用）
 【初始化与刷新】
   游戏接入类继承 CGMPanelView。
   接入 Ctor(owner) 先调用自身类的 Super.Ctor(self, owner)，再准备下例数据。
-  接入 OnReady() 先调用自身类的 Super.OnReady(self)，再依次
-  self:BindUIData()、self:Show()；父 OnReady 负责绑定节点，OnShow 会刷新。
+  宿主调用 OnReady，依次执行 BindControls、BindUIData 和首次刷新，再按需 Show。
   GetUIConfig() 默认返回 self.Config；GetUIState() 默认返回 self.State。
-  RefreshUI() 调用 Render(GetUIState())，输入是完整快照，不合并增量，
+  RefreshUI() 调用 Render(GetUIState(), GetUIConfig())，输入是完整快照，不合并增量，
   不自动补齐业务字段。可修改已有表或替换整表，但每次刷新须满足完整契约。
   后续先更新 Config/State，再 self:RefreshUI()；异步未就绪按本页规则处理。
   无需覆写 Render 或手动重复调用 OnReady；业务类覆写生命周期时须保留父调用。
@@ -74,7 +73,7 @@ local FXLoader = FX.Loader
 local CGMPanelView = FX.Class("CGMPanelView", "CUIView")
 
 --- 绑定两页的节点和操作；翻页复用同一底板和关闭按钮。
-function CGMPanelView:OnReady()
+function CGMPanelView:BindControls()
     local root = FXLoader:PlayerGui("GMPanelUI")
     self.Panel = FXLoader:Here(root, "PopupPanelImg")
     self.Title = FXLoader:Here(root, "TitleBox")
@@ -138,7 +137,6 @@ function CGMPanelView:OnShow()
     self.Panel.Visible = true
     self.Title.Visible = true
     self:CancelReset()
-    self:RefreshUI()
 end
 
 -- 清除本地二次确认，不改业务状态。
@@ -217,7 +215,7 @@ end
 
 --- 在同一个窗口切换两页，并按当前显隐状态显示下一步操作。
 --- @param state table 当前请求状态及两项本地拍照设置。
-function CGMPanelView:Render(state)
+function CGMPanelView:Render(state, config)
     self._mainBox.Visible = not self._photoPage
     self._photoBox.Visible = self._photoPage
     self._mainTitle.Visible = not self._photoPage

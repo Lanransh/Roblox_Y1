@@ -37,13 +37,6 @@ function CWeaponShopPreview:Ctor(owner)
     }
 end
 
--- 绑定展示后刷新。
-function CWeaponShopPreview:OnReady()
-    CWeaponShopPreview.Super.OnReady(self)
-    self:BindUIData()
-    self:Show()
-end
-
 -- 模拟购买与装备成功，正式游戏必须替换为服务端结果。
 -- @param action string Buy、Equip 或 Close。
 -- @param payload table 稳定 weaponId，Close 为空表。

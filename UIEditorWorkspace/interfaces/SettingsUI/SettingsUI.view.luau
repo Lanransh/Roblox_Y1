@@ -24,10 +24,9 @@
 【初始化与刷新】
   游戏接入类继承 CSettingsView。
   接入 Ctor(owner) 先调用自身类的 Super.Ctor(self, owner)，再准备下例数据。
-  接入 OnReady() 先调用自身类的 Super.OnReady(self)，再依次
-  self:BindUIData()、self:Show()；父 OnReady 负责绑定节点，OnShow 会刷新。
+  宿主调用 OnReady，依次执行 BindControls、BindUIData 和首次刷新，再按需 Show。
   GetUIConfig() 默认返回 self.Config；GetUIState() 默认返回 self.State。
-  RefreshUI() 调用 Render(GetUIState())，输入是完整快照，不合并增量，
+  RefreshUI() 调用 Render(GetUIState(), GetUIConfig())，输入是完整快照，不合并增量，
   不自动补齐业务字段。可修改已有表或替换整表，但每次刷新须满足完整契约。
   后续先更新 Config/State，再 self:RefreshUI()；异步未就绪按本页规则处理。
   无需覆写 Render 或手动重复调用 OnReady；业务类覆写生命周期时须保留父调用。
@@ -123,7 +122,7 @@ function CSettingsView:OnHide()
 end
 
 -- 绑定音量与开关节点；事件只连接一次。
-function CSettingsView:OnReady()
+function CSettingsView:BindControls()
     local root = FXLoader:PlayerGui("SettingsUI")
 
     self.Sliders = {
@@ -224,14 +223,9 @@ function CSettingsView:OnReady()
     end))
 end
 
--- 窗口重新显示时读取完整的最新状态。
-function CSettingsView:OnShow()
-    self:RefreshUI()
-end
-
 -- 按完整 State 更新音量与开关显示。
 -- @param state table 本文件头定义的完整设置快照
-function CSettingsView:Render(state)
+function CSettingsView:Render(state, config)
     for setting, slider in pairs(self.Sliders) do
         local value = state[setting]
         local ratio = math.clamp(value / 100, 0, 1)

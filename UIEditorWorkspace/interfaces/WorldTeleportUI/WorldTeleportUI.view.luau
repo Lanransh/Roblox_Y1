@@ -18,7 +18,7 @@
     清除请求必须设 nil，不用 ""；空字符串也会被当成正在请求。
   error: string，可选，省略 nil；失败提示原文，经 Text.TrSource 查询；
     nil 或 "" 均隐藏错误区域。
-  没有独立 loading 字段；完整数据未就绪时延后 BindUIData/Show，
+  没有独立 loading 字段；完整数据未就绪时延后 OnReady 和 Show，
   或明确提供 worlds={} 的空列表，不能依赖框架补齐字段。
 
 【最小完整数据（接入 Ctor 调用父构造之后）】
@@ -30,10 +30,9 @@
 【初始化与刷新】
   游戏接入类继承 CWorldTeleportView。
   接入 Ctor(owner) 先调用自身类的 Super.Ctor(self, owner)，再准备下例数据。
-  接入 OnReady() 先调用自身类的 Super.OnReady(self)，再依次
-  self:BindUIData()、self:Show()；父 OnReady 负责绑定节点，OnShow 会刷新。
+  宿主调用 OnReady，依次执行 BindControls、BindUIData 和首次刷新，再按需 Show。
   GetUIConfig() 默认返回 self.Config；GetUIState() 默认返回 self.State。
-  RefreshUI() 调用 Render(GetUIState())，输入是完整快照，不合并增量，
+  RefreshUI() 调用 Render(GetUIState(), GetUIConfig())，输入是完整快照，不合并增量，
   不自动补齐业务字段。可修改已有表或替换整表，但每次刷新须满足完整契约。
   后续先更新 Config/State，再 self:RefreshUI()；异步未就绪按本页规则处理。
   无需覆写 Render 或手动重复调用 OnReady；业务类覆写生命周期时须保留父调用。
@@ -75,7 +74,7 @@ local TranslationTexts = Text.Define("WorldTeleportUI", {
 CWorldTeleportView.BaseViewTranslationTexts = TranslationTexts
 
 -- 绑定固定窗口与隐藏条目原型，关闭事件只连接一次。
-function CWorldTeleportView:OnReady()
+function CWorldTeleportView:BindControls()
     local root = FXLoader:PlayerGui("WorldTeleportUI")
     self.ListBox = FXLoader:Here(root, "WindowBox.PopupPanelImg.WorldListBox")
     self.EmptyTxt = FXLoader:Here(root, "WindowBox.PopupPanelImg.EmptyTxt")
@@ -87,11 +86,6 @@ function CWorldTeleportView:OnReady()
     self:TrackConnection(closeBtn.Activated:Connect(function()
         self:EmitUIAction("Close", {})
     end))
-end
-
--- 每次打开读取最新配置和完整状态，不重复绑定事件。
-function CWorldTeleportView:OnShow()
-    self:RefreshUI()
 end
 
 -- 新业务 ID 才克隆完整原型，注册事件及独立释放函数。
@@ -134,7 +128,7 @@ end
 
 -- 按完整配置更新列表，按稳定 ID 复用、排序、清理条目。
 -- @param state table 文件头定义的完整 State
-function CWorldTeleportView:Render(state)
+function CWorldTeleportView:Render(state, config)
     local worlds = self:GetUIConfig().worlds
     local seen = {}
     for index, world in ipairs(worlds) do

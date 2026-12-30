@@ -39,13 +39,6 @@ function Preview:FormatNumber(value)
     return amount .. suffixes[index]
 end
 
--- 先绑定节点，再绑定完整数据并显示界面。
-function Preview:OnReady()
-    Preview.Super.OnReady(self)
-    self:BindUIData()
-    self:Show()
-end
-
 -- 模拟即时成功；拒绝隐藏、未就绪、请求中及完成后的业务动作。
 -- @param action string CloseRebirth / RequestSkip / RequestRebirth
 -- @param payload table 空表，与展示���约一致

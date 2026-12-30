@@ -18,13 +18,6 @@ function CGMPanelPreview:Ctor(owner)
     self.RequiredRebirthLevel = 325
 end
 
--- 父方法绑定完成后初始化并显示。
-function CGMPanelPreview:OnReady()
-    CGMPanelPreview.Super.OnReady(self)
-    self:BindUIData()
-    self:Show()
-end
-
 --- 模拟命令只更新内存，拍照选项通过状态反映在按钮上。
 --- @param action string 稳定命令名。
 --- @param payload table 对应命令的输入或空表。

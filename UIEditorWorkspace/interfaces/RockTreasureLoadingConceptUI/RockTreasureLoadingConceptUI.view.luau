@@ -18,9 +18,9 @@ State（完整输入）：
   状态文字由 status 选择预定义译文，不依据数字判断加载完成。
 
 初始化与刷新：
-  GetUIState() 默认读取 self.State，RefreshUI() 调用 Render(GetUIState())。
+  GetUIState() 默认读取 self.State，RefreshUI() 调用 Render(GetUIState(), GetUIConfig())。
   首次显示前准备 State；后续替换完整 State 再 RefreshUI()。
-  OnShow 刷新当前状态，项目按真实准备结果调用 Hide()。
+  重开时刷新当前状态，项目按真实准备结果调用 Hide()。
 
 展示与交互规则：
   填充比例限制在 0 到 1，数字保留实际输入的整数显示。
@@ -30,14 +30,14 @@ State（完整输入）：
 
 接口实现清单：
   必须实现的生命周期：
-    OnReady() -> 无返回值；先父 OnReady 绑定节点，再准备订阅、刷新和 Show。
+    OnReady() -> 无返回值；由框架绑定节点、数据并首次刷新，外部调用 Show。
     Ctor(owner: table) -> 无返回值；如覆写，先父 Ctor 再准备 State。
   按条件覆写：
     Dtor() -> 无返回值；有未托管资源时先清理自身资源，再父 Dtor。
   继承无需重写：
     GetUIState() -> table，读取 self.State。
     GetUIConfig() -> table，本页不消费。
-    OnShow() -> 无返回值，刷新状态。
+    OnShow() -> 无返回值，启动动画。
   仅调用：
     RefreshUI() / Show() / Hide() -> 无返回值。
     TrackConnection(connection) -> 原连接，托管项目订阅。
@@ -48,7 +48,7 @@ State（完整输入）：
 
 项目接入步骤：
   1. 在 Generated 外继承本 View；初始化完成后加载并挂载游戏子类。
-  2. 父构造后准备 State；父 OnReady 后订阅真实加载数据并托管连接。
+  2. 父构造后准备 State；在 BindUIData 中订阅真实加载数据并托管连接。
   3. 首次刷新并 Show；每次数据变化后更新完整 State，再 RefreshUI。
   4. 沿用游戏已有翻译刷新机制，在语言就绪或改变后 RefreshUI。
   5. 真实资源及进入条件由项目检查，完成后 Hide；重新 Show 会读取最新状态。
@@ -82,7 +82,7 @@ CRockTreasureLoadingConceptView.OpenAnimation = false
 CRockTreasureLoadingConceptView.ScreenAdaptation = false
 
 -- 绑定现有节点，保留设计中的插画大小与位置。
-function CRockTreasureLoadingConceptView:OnReady()
+function CRockTreasureLoadingConceptView:BindControls()
     local root = FXLoader:PlayerGui("RockTreasureLoadingConceptUI")
     local fitScale = FXLoader:Here(root, "ContentBox.FitScale")
     -- 可用尺寸改变时只缩放前景，保留全屏背景。
@@ -92,9 +92,9 @@ function CRockTreasureLoadingConceptView:OnReady()
             fitScale.Scale = math.min(size.X / 1280, size.Y / 720)
         end
     end
-    self:TrackConnection(root:GetPropertyChangedSignal("AbsoluteSize"):Connect(updateLayout))
-    updateLayout()
     if game then
+        self:TrackConnection(root:GetPropertyChangedSignal("AbsoluteSize"):Connect(updateLayout))
+        updateLayout()
         FXLoader:Here(root, "InputBlockBox").Active = true
     end
     self.SkipBtn = FXLoader:Here(root, "ContentBox.SkipBtn")
@@ -114,13 +114,12 @@ end
 
 -- 显示时重新求值翻译和当前进度。
 function CRockTreasureLoadingConceptView:OnShow()
-    self:RefreshUI()
     self:StartMoneyRain()
 end
 
 -- 只消费完整展示状态，不负责加载或完成判定。
 -- @param state table，current/target 可选，详见文件头契约
-function CRockTreasureLoadingConceptView:Render(state)
+function CRockTreasureLoadingConceptView:Render(state, config)
     self:SetButtonEnabled(self.SkipBtn, state.status ~= "Failed" and not state.skipRequested)
     self.SkipTxt.Text = Text.Tr(state.skipRequested and TranslationTexts.Skipping or TranslationTexts.Skip)
     self.LoadingStatusTxt.Text = Text.Tr(TranslationTexts[state.status or "Loading"])
@@ -164,15 +163,15 @@ end
 --- 按当前屏幕计算下落位置，尺寸变化不新增动画和节点。
 --- @param deltaTime number 距上一帧秒数。
 function CRockTreasureLoadingConceptView:UpdateMoneyRain(deltaTime)
-    local area = self.MoneyRainBox.AbsoluteSize
+    local area = self.MoneyRainBox.AbsoluteSize or Vector2.new(1280, 720)
     local scale = math.min(area.X / 1280, area.Y / 720)
     for index, entry in ipairs(self._moneyRain) do
         entry.phase = (entry.phase + deltaTime / entry.duration) % 1
         local progress = entry.phase * entry.phase
         entry.icon.Position = UDim2.fromOffset(
-            entry.x * (area.X - 80 * scale) + 40 * scale + entry.drift * scale * progress,
-            -80 * scale + (area.Y + 180 * scale) * progress)
-        entry.icon.Size = UDim2.fromOffset(entry.size * scale, entry.size * scale)
+            math.round(entry.x * (area.X - 80 * scale) + 40 * scale + entry.drift * scale * progress),
+            math.round(-80 * scale + (area.Y + 180 * scale) * progress))
+        entry.icon.Size = UDim2.fromOffset(math.round(entry.size * scale), math.round(entry.size * scale))
         entry.icon.Rotation = entry.rotation + entry.spin * progress
     end
 end

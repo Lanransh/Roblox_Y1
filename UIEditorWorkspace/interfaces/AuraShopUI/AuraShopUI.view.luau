@@ -44,10 +44,9 @@
 【初始化与刷新】
   游戏接入类继承 CAuraShopView。
   接入 Ctor(owner) 先调用自身类的 Super.Ctor(self, owner)，再准备下例数据。
-  接入 OnReady() 先调用自身类的 Super.OnReady(self)，再依次
-  self:BindUIData()、self:Show()；父 OnReady 负责绑定节点，OnShow 会刷新。
+  宿主调用 OnReady，依次执行 BindControls、BindUIData 和首次刷新，再按需 Show。
   GetUIConfig() 默认返回 self.Config；GetUIState() 默认返回 self.State。
-  RefreshUI() 调用 Render(GetUIState())，输入是完整快照，不合并增量，
+  RefreshUI() 调用 Render(GetUIState(), GetUIConfig())，输入是完整快照，不合并增量，
   不自动补齐业务字段。可修改已有表或替换整表，但每次刷新须满足完整契约。
   后续先更新 Config/State，再 self:RefreshUI()；异步未就绪按本页规则处理。
   无需覆写 Render 或手动重复调用 OnReady；业务类覆写生命周期时须保留父调用。
@@ -115,7 +114,7 @@ function CAuraShopView:FormatPrice(value)
 end
 
 -- 绑定窗口与隐藏原型，只在首次准备时连接关闭按钮。
-function CAuraShopView:OnReady()
+function CAuraShopView:BindControls()
     local root = FXLoader:PlayerGui("AuraShopUI")
     self.Root = root
     self.Panel = FXLoader:Here(root, "PopupPanelImg")
@@ -131,14 +130,9 @@ function CAuraShopView:OnReady()
     end))
 end
 
--- 打开时应用当前完整数据。
-function CAuraShopView:OnShow()
-    self:RefreshUI()
-end
-
 -- 根据稳定 ID 增删和更新条目，颜色始终从品质配置读取。
 -- @param state table 完整状态，字段见文件头。
-function CAuraShopView:Render(state)
+function CAuraShopView:Render(state, config)
     local config = self:GetUIConfig()
     self.Panel.Visible = state.open
     self.TitleBox.Visible = state.open

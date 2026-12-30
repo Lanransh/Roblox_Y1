@@ -22,7 +22,7 @@
   不修改原始数值。
   没有列表或 error 字段，失败提示由接入层负责。
   异步未就绪时可设 RequiredLevel=0，但其他必填字段仍须提供；
-  若倍率等数据也未就绪，延后 BindUIData/Show，而不是传残缺 State。
+  若倍率等数据也未就绪，延后 OnReady 和 Show，而不是传残缺 State。
 
 【最小完整数据（接入 Ctor 调用父构造之后）】
   self.State = {
@@ -34,10 +34,9 @@
 【初始化与刷新】
   游戏接入类继承 CRebirthUICompClass。
   接入 Ctor(owner) 先调用自身类的 Super.Ctor(self, owner)，再准备下例数据。
-  接入 OnReady() 先调用自身类的 Super.OnReady(self)，再依次
-  self:BindUIData()、self:Show()；父 OnReady 负责绑定节点，OnShow 会刷新。
+  宿主调用 OnReady，依次执行 BindControls、BindUIData 和首次刷新，再按需 Show。
   GetUIConfig() 默认返回 self.Config；GetUIState() 默认返回 self.State。
-  RefreshUI() 调用 Render(GetUIState())，输入是完整快照，不合并增量，
+  RefreshUI() 调用 Render(GetUIState(), GetUIConfig())，输入是完整快照，不合并增量，
   不自动补齐业务字段。可修改已有表或替换整表，但每次刷新须满足完整契约。
   后续先更新 Config/State，再 self:RefreshUI()；异步未就绪按本页规则处理。
   无需覆写 Render 或手动重复调用 OnReady；业务类覆写生命周期时须保留父调用。
@@ -93,7 +92,7 @@ function UI:FormatNumber(value)
 end
 
 -- 绑定已有设计节点与按钮；刷新时不重复连接事件。
-function UI:OnReady()
+function UI:BindControls()
     local root = FXLoader:PlayerGui("RebirthUI")
     self.Panel = FXLoader:Here(root, "PopupPanelImg")
     self.TitleBox = FXLoader:Here(root, "TitleBox")
@@ -124,14 +123,9 @@ function UI:OnReady()
     end))
 end
 
--- 打开时刷新最新完整状态，不重新绑定事件。
-function UI:OnShow()
-    self:RefreshUI()
-end
-
 -- 更新完整状态对应的展示；字段定义见文件头。
 -- @param state table 重生 State，Pending 可省略
-function UI:Render(state)
+function UI:Render(state, config)
     self.Panel.Visible = state.Open
     self.TitleBox.Visible = state.Open
     self.RebirthBtn.Visible = not state.AtMax

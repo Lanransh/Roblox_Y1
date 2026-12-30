@@ -38,13 +38,6 @@ function CAuraShopPreview:Ctor(owner)
     }
 end
 
--- 绑定展示后刷新。
-function CAuraShopPreview:OnReady()
-    CAuraShopPreview.Super.OnReady(self)
-    self:BindUIData()
-    self:Show()
-end
-
 -- 模拟购买与装备成功，正式游戏必须替换为服务端结果。
 -- @param action string Buy、Equip 或 Close。
 -- @param payload table 稳定 auraId，Close 为空表。

@@ -36,13 +36,6 @@ function CLootSellPreview:Ctor(owner)
     end
 end
 
--- 父层绑定后初次展示。
-function CLootSellPreview:OnReady()
-    CLootSellPreview.Super.OnReady(self)
-    self:BindUIData()
-    self:Show()
-end
-
 -- 校验稳定实例 ID 后模拟出售整个列表。
 -- @param action string Sell 或 Close
 -- @param payload table entryIds 和 multiplier，关闭时为空表

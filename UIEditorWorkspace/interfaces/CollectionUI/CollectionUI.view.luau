@@ -35,10 +35,9 @@
 【初始化与刷新】
   游戏接入类继承 CCollectionView。
   接入 Ctor(owner) 先调用自身类的 Super.Ctor(self, owner)，再准备下例数据。
-  接入 OnReady() 先调用自身类的 Super.OnReady(self)，再依次
-  self:BindUIData()、self:Show()；父 OnReady 负责绑定节点，OnShow 会刷新。
+  宿主调用 OnReady，依次执行 BindControls、BindUIData 和首次刷新，再按需 Show。
   GetUIConfig() 默认返回 self.Config；GetUIState() 默认返回 self.State。
-  RefreshUI() 调用 Render(GetUIState())，输入是完整快照，不合并增量，
+  RefreshUI() 调用 Render(GetUIState(), GetUIConfig())，输入是完整快照，不合并增量，
   不自动补齐业务字段。可修改已有表或替换整表，但每次刷新须满足完整契约。
   后续先更新 Config/State，再 self:RefreshUI()；异步未就绪按本页规则处理。
   无需覆写 Render 或手动重复调用 OnReady；业务类覆写生命周期时须保留父调用。
@@ -84,7 +83,7 @@ function CCollectionView:FormatNumber(value)
 end
 
 -- 绑定窗口、统计与隐藏卡片原型，只连接关闭操作。
-function CCollectionView:OnReady()
+function CCollectionView:BindControls()
     local root = FXLoader:PlayerGui("CollectionUI")
     self.Root = root
     self.List = FXLoader:Here(root, "PopupPanelImg.ItemListBox")
@@ -98,11 +97,6 @@ function CCollectionView:OnReady()
     self:TrackConnection(close.Activated:Connect(function()
         self:EmitUIAction("Close", {})
     end))
-end
-
--- 打开时刷新完整业务数据。
-function CCollectionView:OnShow()
-    self:RefreshUI()
 end
 
 -- 新增稳定 ID 的卡片，仅保存图标、名称与清理方法。
@@ -127,7 +121,7 @@ end
 
 -- 刷新四列卡片及累计力量，复用已有 ID 并清理移除项。
 -- @param state table 文件头定义的完整 State
-function CCollectionView:Render(state)
+function CCollectionView:Render(state, config)
     self.Root.Enabled = state.open
     local config = self:GetUIConfig()
     self.Rule.Text = Text.Tr(TranslationTexts.StrengthRule, {

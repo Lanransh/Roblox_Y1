@@ -20,13 +20,6 @@ function CWorldTeleportPreview:Ctor(owner)
     }
 end
 
--- 先绑定父界面，再提供数据并显示模拟列表。
-function CWorldTeleportPreview:OnReady()
-    CWorldTeleportPreview.Super.OnReady(self)
-    self:BindUIData()
-    self:Show()
-end
-
 -- 模拟传送只更新当前世界，不请求服务器或移动玩家。
 -- @param action string Teleport 或 Close
 -- @param payload table Teleport 携带 worldId，Close 为空表

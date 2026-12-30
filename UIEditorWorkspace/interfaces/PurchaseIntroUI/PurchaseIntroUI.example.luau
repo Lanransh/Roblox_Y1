@@ -9,13 +9,6 @@ function CPurchaseIntroPreview:Ctor(owner)
     self.State = {status = "Ready", pending = false}
 end
 
---- 绑定完成后显示 VIP 专属内容，价格仅为模拟数据。
-function CPurchaseIntroPreview:OnReady()
-    CPurchaseIntroPreview.Super.OnReady(self)
-    self:BindUIData()
-    self:Show()
-end
-
 --- 模拟购买成功与关闭，不访问真实资格或支付接口。
 --- @param action string Buy 或 Close。
 --- @param payload table Buy 的稳定 itemId，Close 不使用。

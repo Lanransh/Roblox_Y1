@@ -15,13 +15,6 @@ function CFriendBoostPreview:Ctor(owner)
     }
 end
 
---- 绑定完成后显示示例倍率和计入规则。
-function CFriendBoostPreview:OnReady()
-    CFriendBoostPreview.Super.OnReady(self)
-    self:BindUIData()
-    self:Show()
-end
-
 --- 记录预览邀请动作，关闭时隐藏窗口。
 --- @param action string Invite 或 Close。
 --- @param payload table 两个动作均不包含业务参数。

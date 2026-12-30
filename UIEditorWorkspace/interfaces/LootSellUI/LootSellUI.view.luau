@@ -45,10 +45,9 @@
 【初始化与刷新】
   游戏接入类继承 CLootSellView。
   接入 Ctor(owner) 先调用自身类的 Super.Ctor(self, owner)，再准备下例数据。
-  接入 OnReady() 先调用自身类的 Super.OnReady(self)，再依次
-  self:BindUIData()、self:Show()；父 OnReady 负责绑定节点，OnShow 会刷新。
+  宿主调用 OnReady，依次执行 BindControls、BindUIData 和首次刷新，再按需 Show。
   GetUIConfig() 默认返回 self.Config；GetUIState() 默认返回 self.State。
-  RefreshUI() 调用 Render(GetUIState())，输入是完整快照，不合并增量，
+  RefreshUI() 调用 Render(GetUIState(), GetUIConfig())，输入是完整快照，不合并增量，
   不自动补齐业务字段。可修改已有表或替换整表，但每次刷新须满足完整契约。
   后续先更新 Config/State，再 self:RefreshUI()；异步未就绪按本页规则处理。
   无需覆写 Render 或手动重复调用 OnReady；业务类覆写生命周期时须保留父调用。
@@ -120,7 +119,7 @@ function CLootSellView:FormatNumber(value)
 end
 
 -- 绑定静态节点，事件只连接一次。
-function CLootSellView:OnReady()
+function CLootSellView:BindControls()
     local root = FXLoader:PlayerGui("LootSellUI")
     self.Panel = FXLoader:Here(root, "PopupPanelImg")
     self.Title = FXLoader:Here(root, "TitleBox")
@@ -203,11 +202,6 @@ function CLootSellView:ConfirmDoubleSale(method)
     self:RefreshUI()
 end
 
--- 打开时刷新最新数据。
-function CLootSellView:OnShow()
-    self:RefreshUI()
-end
-
 -- 发送当前背包条目的稳定身份，不使用名称或列表位置。
 -- @return table 稳定条目 ID 数组
 function CLootSellView:GetEntryIds()
@@ -229,7 +223,7 @@ end
 
 -- 按稳定 ID 更新条目，只创建新增条目并清理已移除条目。
 -- @param state table 完整列表状态，见文件头
-function CLootSellView:Render(state)
+function CLootSellView:Render(state, config)
     if not state.isOpen or #state.items == 0 then
         self.DoubleSaleOpen = false
     end

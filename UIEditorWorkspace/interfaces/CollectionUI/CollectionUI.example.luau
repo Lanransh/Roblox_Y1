@@ -59,13 +59,6 @@ function CCollectionPreview:Ctor(owner)
     }
 end
 
--- 绑定完成后加载数据并显示图鉴。
-function CCollectionPreview:OnReady()
-    CCollectionPreview.Super.OnReady(self)
-    self:BindUIData()
-    self:Show()
-end
-
 -- 模拟只响应关闭，不再提供领取或发奖行为。
 -- @param action string Close
 -- @param payload table 空表
